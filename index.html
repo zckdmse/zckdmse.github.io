@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Romansa | Kumpulan Puisi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Website romansa.</h2>
+            <a href="#beranda">Beranda</a>
+            <a href="#koleksi">Koleksi Puisi</a>
+            <a href="#tentang">Tentang</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <p class="subjudul">SEBUAH RUANG UNTUK RASA</p>
+            <h1>Ketika Kata<br>Menjadi Perasaan.</h1>
+            <p>
+                Sebab tidak semua perasaan mampu
+                disampaikan melalui suara.
+                Terkadang, puisi menjadi cara terbaik
+                untuk mengungkapkannya.
+            </p>
+            <a href="#koleksi" class="tombol">
+                Jelajahi Puisi
+            </a>
+        </div>
+    </section>
+
+    <section class="koleksi" id="koleksi">
+
+        <p class="subjudul">KOLEKSI SAYA</p>
+        <h2>Puisi-Puisi Romansa</h2>
+        <p class="deskripsi">
+            Kumpulan kata tentang cinta, rindu,
+            harapan, dan perasaan.
+        </p>
+
+        <div class="puisi-container" id="daftar-puisi">
+        </div>
+
+    </section>
+
+    <section class="pembaca" id="pembaca">
+        <div class="isi-puisi">
+            <p class="subjudul">RUANG BACA</p>
+            <h2 id="judul-puisi">Judul Puisi</h2>
+            <p id="penulis">Oleh: Rizki Pebriyan</p>
+
+            <div id="teks-puisi"></div>
+
+            <button onclick="puisiSebelumnya()">
+                Sebelumnya
+            </button>
+
+            <button onclick="puisiBerikutnya()">
+                Berikutnya
+            </button>
+
+            <button onclick="tutupPuisi()" class="tutup">
+                Tutup Puisi
+            </button>
+        </div>
+    </section>
+
+    <section class="tentang" id="tentang">
+        <h2>Tentang Web Romansa</h2>
+        <p>
+            Website Romansa adalah tempat bagi setiap
+            perasaan untuk menemukan kata-katanya.
+            Sebuah ruang sederhana untuk mereka
+            yang mencintai, merindukan, dan berharap.
+        </p>
+    </section>
+
+    <footer>
+        <p>Hubungi Ryan : 085693106094</p>
+    </footer>
+  <p> © 2026 Website Romansa. Dibuat dengan rasa</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

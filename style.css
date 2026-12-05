@@ -1,0 +1,242 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #160e10;
+    color: #f5e8df;
+}
+
+header {
+    background: #211416;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #dba58e;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #f5e8df;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #dba58e;
+}
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+        linear-gradient(90deg, #160e10, #160e10bb),
+        url("https://images.unsplash.com/photo-1519681393784-d120267933ba")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subjudul {
+    color: #dba58e;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.hero-content > p:not(.subjudul) {
+    line-height: 1.8;
+    color: #d7c4ba;
+    margin-bottom: 30px;
+}
+
+.tombol {
+    display: inline-block;
+    background: #a75d60;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.tombol:hover {
+    background: #c27a7d;
+}
+
+.koleksi {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.koleksi h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.deskripsi {
+    color: #bca9a0;
+    margin-bottom: 40px;
+}
+
+.puisi-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.kartu {
+    background: #291b1e;
+    padding: 30px 20px;
+    border: 1px solid #56383c;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.kartu:hover {
+    transform: translateY(-8px);
+    border-color: #dba58e;
+}
+
+.kartu h3 {
+    color: #e3b49f;
+    margin-bottom: 15px;
+}
+
+.kartu p {
+    color: #c8b5ab;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.kartu button,
+.isi-puisi button {
+    background: #a75d60;
+    border: none;
+    padding: 11px 18px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.kartu button:hover,
+.isi-puisi button:hover {
+    background: #c27a7d;
+}
+
+.pembaca {
+    display: none;
+    padding: 70px 20px;
+    background: #251719;
+    text-align: center;
+}
+
+.pembaca.aktif {
+    display: block;
+    animation: muncul 0.6s ease;
+}
+
+.isi-puisi {
+    max-width: 650px;
+    margin: auto;
+}
+
+.isi-puisi h2 {
+    font-size: 35px;
+    color: #e3b49f;
+    margin-bottom: 10px;
+}
+
+#penulis {
+    color: #bca9a0;
+    margin-bottom: 30px;
+}
+
+#teks-puisi {
+    white-space: pre-line;
+    line-height: 2;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.tutup {
+    background: #554044 !important;
+}
+
+.tentang {
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.tentang h2 {
+    color: #e3b49f;
+    margin-bottom: 20px;
+}
+
+.tentang p {
+    max-width: 650px;
+    margin: auto;
+    color: #c8b5ab;
+    line-height: 1.9;
+}
+
+footer {
+    background: #211416;
+    padding: 25px;
+    text-align: center;
+    color: #bca9a0;
+    font-size: 13px;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 8%;
+    }
+
+    .koleksi h2 {
+        font-size: 27px;
+    }
+}
+
+
